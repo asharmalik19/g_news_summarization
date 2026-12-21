@@ -22,7 +22,7 @@ class GeminiEmbeddingFunction(EmbeddingFunction):
             embedding_task = "retrieval_query"
 
         response = self.client.models.embed_content(
-            model="models/text-embedding-004",
+            model="models/gemini-embedding-2",
             contents=input,
             config=types.EmbedContentConfig(
                 task_type=embedding_task,
